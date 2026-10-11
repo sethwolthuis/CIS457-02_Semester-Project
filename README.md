@@ -2,7 +2,7 @@
 
 ## Part 1
 
-This part will use a TCP client and server to send messages between each other and the close the conenction.
+This part will use a TCP client and server to send messages between each other and then close the conenction.
 
 ### How to run
 
