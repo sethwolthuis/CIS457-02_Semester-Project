@@ -6,7 +6,7 @@ This part will use a TCP client and server to send messages between each other a
 
 ### How to run
 
-1. Run server frist:
+1. Run server first:
 py server.py
 
 2. Run the client in another terminal:
