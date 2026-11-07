@@ -3,6 +3,7 @@ Server-side code for a simple TCP communication.
 """
 
 from socket import *
+import threading
 
 # Define the port the server will use
 serverPort = 12000

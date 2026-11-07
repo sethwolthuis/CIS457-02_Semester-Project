@@ -1,4 +1,5 @@
 from socket import*
+import threading
 
 #The client needs the server name and port so it knows where to connect
 serverName = 'localhost'
@@ -7,16 +8,20 @@ serverPort = 12000
 #create a TCP socket
 clientSocket = socket(AF_INET, SOCK_STREAM)
 
-#connect to our server
-clientSocket.connect((serverName, serverPort))
+#Will now keep listening for messages from the server
+def receiveMessages():
+    while True:
+        reply = clientSocket.recv(1024).decode()
 
-# Type out a message to the server and send it/ turn it into bytes
-message = input('Message to Server: ')
-clientSocket.send(message.encode())
+    if not reply:
+        break
+    print('\nFrom Server:',reply)
 
-#Receive the server's reply and decode it to print it out
-reply = clientSocket.recv(1024).decode()
-print('From Server:', reply)
+#starts a thread so that the client can listen for messages
+receiveThread = threading.Thread(target=receiveMessages)
+receiveThread.start()
 
-# Close connection to the server
-clientSocket.close()
+#keeps letting the client type and send out messages
+while True:
+    message = input('Type a message to the Server: ')
+    clientSocket.send(message.encode())
