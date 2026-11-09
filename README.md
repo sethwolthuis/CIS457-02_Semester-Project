@@ -20,7 +20,7 @@ py client.py
 
 ## Part 2
 
-Part 2 will allow the client and servver to keep sending messages without closing after just one messgae.
+Part 2 will allow the client and server to keep sending messages without closing after just one message.
 
 Threading is used so each side can listen for incoming messages while still being able  to type and send messages
 
@@ -36,4 +36,4 @@ Threading is used so each side can listen for incoming messages while still bein
 
 3. Type messages from either the client or server.
 
-4. Both sides can continue sending messages without having to take trun.
+4. Both sides can continue sending messages without having to take turns.
