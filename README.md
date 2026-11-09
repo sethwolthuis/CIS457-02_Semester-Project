@@ -17,3 +17,23 @@ py client.py
 4. Type a reply from the server.
 
 5. Conenction closes.
+
+## Part 2
+
+Part 2 will allow the client and servver to keep sending messages without closing after just one messgae.
+
+Threading is used so each side can listen for incoming messages while still being able  to type and send messages
+
+### How to run
+
+1. Run the server first:
+
+    py server.py
+
+2. Run the client in a different terminal:
+
+    py client.py
+
+3. Type messages from either the client or server.
+
+4. Both sides can continue sending messages without having to take trun.

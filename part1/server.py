@@ -1,7 +1,3 @@
-"""
-Server-side code for a simple TCP communication.
-"""
-
 from socket import *
 import threading
 
@@ -22,13 +18,20 @@ print('The server is ready to receive')
 connectionSocket, addr = serverSocket.accept()
 print('Connected to', addr)
 
-# Receive the message from the client and print it
-sentence = connectionSocket.recv(1024).decode()
-print('From Client:', sentence)
+#function to keep listening for messages from client
+def receiveMessages():
+    while True:
+        sentence = connectionSocket.recv(1024).decode()
+        if not sentence:
+            break
 
-# Tell the server to send a reply to the client
-reply = input('Reply to client: ')
-connectionSocket.send(reply.encode())
+        print('\nFrom Client:', sentence)
 
-# Close the connection socket after sending the reply
-connectionSocket.close()
+#starts a thread so the sever can listen for messages
+receiveThread = threading.Thread(target=receiveMessages)
+receiveThread.start()
+
+#lets the server keep typing and sending messages
+while True:
+    reply = input('Type a message to the Client: ')
+    connectionSocket.send(reply.encode())
