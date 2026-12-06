@@ -18,7 +18,7 @@ def receiveMessages():
 
         if not reply:
             break
-        print('\nFrom Server:',reply)
+        print('\nGroup Chat:', reply)
 
 #starts a thread so that the client can listen for messages
 receiveThread = threading.Thread(target=receiveMessages)
@@ -26,5 +26,5 @@ receiveThread.start()
 
 #keeps letting the client type and send out messages
 while True:
-    message = input('Type a message to the Server: ')
+    message = input('Type a message: ')
     clientSocket.send(message.encode())
