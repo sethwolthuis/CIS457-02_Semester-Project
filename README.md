@@ -1,5 +1,5 @@
 # CIS457-02_Semester-Project
-Team: Seath Wolthuis, Poom Wongvilart, Andrew Sihavong, Aiden Woodland
+Team: Seth Wolthuis, Poom Wongvilart, Andrew Sihavong, Aiden Woodland
 
 ## Part 1
 
@@ -17,7 +17,7 @@ This part will use a TCP client and server to send messages between each other a
 
 4. Type a reply from the server.
 
-5. Connetion closes.
+5. Connection closes.
 
 ## Part 2
 
@@ -62,3 +62,15 @@ Threading is used so the server can listen to multiple clients at the same time.
 5. All other clients will receive the message.
 
 6. Clients can continue chatting without having to take turns.
+
+## Bonus Points
+
+The client asks for the server's IP address when it starts, so it can connect to a server started from another computer.
+
+1. On the server computer, run 'ipconfig' and find the IPv4 address.
+
+2. run 'py server.py' on that computer
+
+3. On the other computer, run 'py client.py' and enter the server computer's IPv4 address
+
+4. Both computers must be on the same network
