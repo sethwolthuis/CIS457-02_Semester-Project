@@ -2,7 +2,7 @@ from socket import*
 import threading
 
 #The client needs the server name and port so it knows where to connect
-serverName = 'localhost'
+serverName = input('Enter the server IP address: ')
 serverPort = 12000
 
 #create a TCP socket
