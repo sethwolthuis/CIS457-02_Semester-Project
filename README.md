@@ -1,8 +1,9 @@
 # CIS457-02_Semester-Project
+Team: Seath Wolthuis, Poom Wongvilart, Andrew Sihavong, Aiden Woodland
 
 ## Part 1
 
-This part will use a TCP client and server to send messages between each other and then close the conenction.
+This part will use a TCP client and server to send messages between each other and then close the connection.
 
 ### How to run
 
@@ -16,7 +17,7 @@ This part will use a TCP client and server to send messages between each other a
 
 4. Type a reply from the server.
 
-5. Conenction closes.
+5. Connetion closes.
 
 ## Part 2
 
@@ -54,8 +55,10 @@ Threading is used so the server can listen to multiple clients at the same time.
 
    py client.py
 
-3. Type a message from any client.
+3. When the client asks for the server IP address, type 'localhost' if the server is on the same computer or type the IPv4 address of the computer running the server.py file.
+  
+4. Type a message from any client.
 
-4. All other clients will receive the message.
+5. All other clients will receive the message.
 
-5. Clients can continue chatting without having to take turns.
+6. Clients can continue chatting without having to take turns.
